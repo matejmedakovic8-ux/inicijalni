@@ -217,3 +217,25 @@ footer {
         margin: 0 4px;
     }
 
+    table {
+        border-collapse: collapse;
+        margin-bottom: 12px;
+    }
+    th, td {
+        border: 1px solid #ccc;
+        padding: 8px 12px;
+        text-align: left;
+    }
+    .otvoreno {
+        color: green;
+        font-weight: bold;
+    }
+    .zatvoreno {
+        color: gray;
+        font-weight: bold;
+    }
+    .popust {
+        background-color: #e8f5e9;
+        font-weight: bold;
+    }
+
