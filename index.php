@@ -264,7 +264,7 @@
         </div>
     </section>
 
-
+    <?php include "misljenja.php"; ?>
     <section id="kontakt" class="contact">
         <div class="section-title">
             <h2>Kontakt</h2>
