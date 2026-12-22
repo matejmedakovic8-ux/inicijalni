@@ -3,13 +3,6 @@ const CIJENA_PO_RACUNALU = 12;
 const POPUST = 0.10;
 const PRAG_POPUSTA = 20;
 ?>
-<!DOCTYPE html>
-<html lang="hr">
-<head>
-    <meta charset="UTF-8">
-    <title>Usluge — Cjenik održavanja</title>
-</head>
-<body>
 
     <h2>Cjenik održavanja računala</h2>
 
@@ -36,7 +29,3 @@ const PRAG_POPUSTA = 20;
             ?>
         </tbody>
     </table>
-
-</body>
-</html>
-
