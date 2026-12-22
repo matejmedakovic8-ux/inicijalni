@@ -14,13 +14,6 @@ if ($dan >= 1 && $dan <= 5 && $sat >= 8 && $sat < 16) {
     $klasa = "zatvoreno";
 }
 ?>
-<!DOCTYPE html>
-<html lang="hr">
-<head>
-    <meta charset="UTF-8">
-    <title>Kontakt — Radno vrijeme</title>
-</head>
-<body>
 
     <h2>Radno vrijeme</h2>
     <table>
@@ -46,6 +39,3 @@ if ($dan >= 1 && $dan <= 5 && $sat >= 8 && $sat < 16) {
         </tbody>
     </table>
     <p class="<?php echo $klasa; ?>"><?php echo $poruka; ?></p>
-
-</body>
-</html>
