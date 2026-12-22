@@ -22,7 +22,7 @@ $usluge = [
 $ukupniZbroj = 0;
 ?>
 
-<?php include "zaglavlje.php"; ?>
+<?php $trenutnaStranica = "usluge.php"; include "zaglavlje.php"; ?>
 
 <main>
     <h1>Usluge</h1>

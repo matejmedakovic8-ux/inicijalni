@@ -179,7 +179,7 @@
 </head>
 
 <body>
-<?php include "zaglavlje.php"; ?>
+<?php $trenutnaStranica = "index.php"; include "zaglavlje.php"; ?>
     </header>
 
 
