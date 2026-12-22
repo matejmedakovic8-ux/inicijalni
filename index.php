@@ -289,6 +289,19 @@
             <textarea name="message"></textarea>
         </label>
         <!-- your other form fields go here -->
+        <label for="zaposlenici">Broj zaposlenika</label>
+<select name="zaposlenici" id="zaposlenici">
+    <?php for ($z = 10; $z <= 200; $z += 10): ?>
+        <option value="<?php echo $z; ?>"><?php echo $z; ?></option>
+    <?php endfor; ?>
+</select>
+
+<label for="godina_osnutka">Godina osnutka</label>
+<select name="godina_osnutka" id="godina_osnutka">
+    <?php for ($g = (int) date("Y"); $g >= 1990; $g--): ?>
+        <option value="<?php echo $g; ?>"><?php echo $g; ?></option>
+    <?php endfor; ?>
+</select>
         <button type="submit">Send</button>
         </form>
     </section>
