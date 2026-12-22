@@ -288,7 +288,6 @@
             Your message:
             <textarea name="message"></textarea>
         </label>
-        <!-- your other form fields go here -->
         <label for="zaposlenici">Broj zaposlenika</label>
 <select name="zaposlenici" id="zaposlenici">
     <?php for ($z = 10; $z <= 200; $z += 10): ?>
@@ -302,15 +301,8 @@
         <option value="<?php echo $g; ?>"><?php echo $g; ?></option>
     <?php endfor; ?>
 </select>
-        <button type="submit">Send</button>
-        </form>
-    </section>
-
-
-    <footer>
-    <?php include "podnozje.php"; ?>
-    </footer>
-
+       
+<?php include "podnozje.php"; ?>
 </main>
 
 </body>
