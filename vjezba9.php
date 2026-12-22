@@ -61,5 +61,6 @@ function povecaj($brojac) {
     return $brojac;
 }
 
+
 echo povecaj($brojac) . "<br>";
 echo $brojac . "<br>";
