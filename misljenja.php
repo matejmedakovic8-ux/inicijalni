@@ -21,6 +21,7 @@ $misljenja = [
 <section>
     <h2>Mišljenja klijenata</h2>
 
+    <p>Prosječna ocjena: <?php echo number_format($zbroj / count($misljenja), 1, ",", "."); ?></p>
     <?php foreach ($misljenja as $misljenje): ?>
         <blockquote>
             <p><?php echo $misljenje["tekst"]; ?></p>
