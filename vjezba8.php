@@ -64,7 +64,7 @@ echo "<p>Zbroj svih cijena: $zbroj €</p>";
 echo "<p>Najskuplja usluga: {$najskuplja['naziv']} ({$najskuplja['cijena']} €)</p>";
 echo "<p>Broj usluga jeftinijih od 500 €: $jeftinijeOd500</p>";
 
-$ocjene =;
+$ocjene = [4, 5, 3, 5, 2];
 $prosjek = array_sum($ocjene) / count($ocjene);
 echo "<p>Prosjek ocjena: " . number_format($prosjek, 2, ",", ".") . "</p>";
 
